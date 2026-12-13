@@ -1,0 +1,59 @@
+exchange:
+  title: "&#00ACFF« Обменник яиц »"
+  size: 54
+  frame-material: GRAY_STAINED_GLASS_PANE
+  input-slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25]
+  reward-slots: [36, 37, 38, 39, 40, 41, 42, 43, 44]
+  reward-lore:
+    ready:
+      - ""
+      - "&fЦена: &#00ACFF%price% &fочк. за &#00ACFF×%amount%"
+      - "&fВы получите: &#00ACFF×%units%"
+      - "&fБудет списано яиц: &#00ACFF%eggs%"
+      - "&fСдача: &#00ACFF%shards% &fоск."
+      - ""
+      - "&#00ACFF‹ЛКМ› &fобменять всё"
+      - "&#00ACFF‹ПКМ› &fобменять один раз"
+    missing:
+      - ""
+      - "&fЦена: &#00ACFF%price% &fочк. за &#00ACFF×%amount%"
+      - "&fНе хватает: &#00ACFF%missing% &fочк."
+    unavailable:
+      - ""
+      - "&cСейчас недоступно"
+  buttons:
+    info:
+      slot: 4
+      material: BOOK
+      name: "&#00ACFF⌈ Положите яйца сверху ⌋"
+      lore:
+        - "&fОчков в меню: &#00ACFF%points%"
+        - "&fВаш множитель: &#00ACFF×%multiplier%"
+        - "&fНаграду выберите в нижнем ряду"
+    deposit-all:
+      slot: 47
+      material: HOPPER
+      name: "&#00ACFF« Положить все яйца »"
+      lore: ["&fПеренести яйца из инвентаря"]
+    top:
+      slot: 49
+      material: GOLD_BLOCK
+      name: "&#00ACFF⌈ Топ по обмену ⌋"
+      lore:
+        - ""
+        - "&fВаше место: &#00ACFF%own_place%"
+        - "&fОбменяно: &#00ACFF%own_eggs% &fяиц, &#00ACFF%own_points% &fочк."
+        - "&#00ACFF‹Клик› &fоткрыть полный топ"
+    return:
+      slot: 51
+      material: ARROW
+      name: "&#00ACFF‹ Забрать яйца"
+      lore: ["&fВернуть яйца в инвентарь"]
+top:
+  title: "&#00ACFF« Топ по обмену »"
+  line: "&#00ACFF%place%. &f%name% — &#00ACFF%eggs% &fяиц / &#00ACFF%points% &fочк."
+  empty-line: "&#00ACFF%place%. &f—"
+  head-name: "&#00ACFF‹%place%› &f%name%"
+  head-lore:
+    - "&fЯиц обменяно: &#00ACFF%eggs%"
+    - "&fОчков набрано: &#00ACFF%points%"

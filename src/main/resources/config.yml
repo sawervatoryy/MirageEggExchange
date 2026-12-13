@@ -1,0 +1,25 @@
+# false — без графического меню, обмен только командами
+use-gui: true
+menu-animation: true
+# Шаг анимации в тиках: 1 или 2
+animation-step-ticks: 1
+
+# Остаток очков:
+#   SHARDS      - забрать все положенные яйца, сдачу выдать осколками
+#   RETURN_EGGS - забрать только нужные яйца, лишние оставить
+#                 (переплата последним яйцом всё равно выдаётся осколками)
+#   BURN        - сдача сгорает
+remainder-mode: SHARDS
+
+# Лимит обменов за одно нажатие (защита от тысяч выпавших предметов)
+max-exchanges-per-click: 512
+
+# Множители очков по правам mirageexchanger.multiplier.<группа>, берётся наибольший
+multipliers: {}
+#  vip: 1.25
+#  premium: 1.5
+
+leaderboard:
+  # EGGS - по количеству яиц, POINTS - по набранным очкам
+  sort-by: EGGS
+  refresh-seconds: 60

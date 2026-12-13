@@ -1,0 +1,79 @@
+# type: ITEM, VAULT, PLAYER_POINTS, COMMAND. slot - из reward-slots в menus.yml
+remainder-shard:
+  points: 1
+  item:
+    material: ECHO_SHARD
+    name: "&#00ACFFОсколок обмена"
+    lore: ["&fПолучен за яйца призыва"]
+rewards:
+  shards:
+    slot: 36
+    type: ITEM
+    price: 1
+    amount: 1
+    item:
+      material: ECHO_SHARD
+      name: "&#00ACFFОсколок обмена"
+      lore: ["&fПолучен за яйца призыва"]
+  rare_shard:
+    slot: 37
+    type: ITEM
+    price: 25
+    amount: 1
+    item:
+      material: AMETHYST_SHARD
+      name: "&#00ACFFРедкий осколок"
+      lore: ["&fРедкая награда обменника"]
+      glow: true
+  villager_egg:
+    slot: 38
+    type: ITEM
+    price: 60
+    amount: 1
+    item:
+      material: VILLAGER_SPAWN_EGG
+  shulker_egg:
+    slot: 39
+    type: ITEM
+    price: 120
+    amount: 1
+    item:
+      material: SHULKER_SPAWN_EGG
+  talisman:
+    slot: 40
+    type: ITEM
+    price: 100
+    amount: 1
+    item:
+      material: HEART_OF_THE_SEA
+      name: "&#00ACFF« Талисман обмена »"
+      lore: ["&fОсобый трофей"]
+      glow: true
+  money:
+    slot: 41
+    type: VAULT
+    price: 10
+    amount: 100
+    item:
+      material: GOLD_INGOT
+      name: "&#00ACFFМонеты"
+      lore: ["&fИгровая валюта"]
+  mythics:
+    slot: 42
+    type: PLAYER_POINTS
+    price: 200
+    amount: 1
+    item:
+      material: NETHER_STAR
+      name: "&#00ACFFМифики"
+      lore: ["&fДонат-валюта"]
+  key:
+    slot: 43
+    type: COMMAND
+    price: 150
+    amount: 1
+    item:
+      material: TRIPWIRE_HOOK
+      name: "&#00ACFFКлюч Mirage"
+      lore: ["&fКлюч от кейса"]
+    commands: ["crate key give %player% mirage %amount%"]

@@ -1,0 +1,17 @@
+# Очки обмена за одно яйцо. Всё, чего нет в списке, стоит default-egg-value.
+default-egg-value: 1
+eggs:
+  CHICKEN_SPAWN_EGG: 1
+  COW_SPAWN_EGG: 2
+  PIG_SPAWN_EGG: 2
+  SHEEP_SPAWN_EGG: 2
+  ZOMBIE_SPAWN_EGG: 3
+  SKELETON_SPAWN_EGG: 4
+  SPIDER_SPAWN_EGG: 4
+  CREEPER_SPAWN_EGG: 10
+  ENDERMAN_SPAWN_EGG: 12
+  BLAZE_SPAWN_EGG: 15
+  VILLAGER_SPAWN_EGG: 25
+  SHULKER_SPAWN_EGG: 50
+# Кастомные яйца удобнее добавлять через /eggs edit
+custom-eggs: {}

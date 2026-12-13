@@ -1,0 +1,33 @@
+prefix: "&#00ACFF⌈Обменник⌋ &f"
+no-eggs: "Нет яиц призыва для обмена."
+not-enough: "Не хватает &#00ACFF%missing% &fочк."
+reward-unavailable: "Эта награда сейчас недоступна. Яйца остались у вас."
+success: "Обмен: &#00ACFF%eggs% &fяиц (&#00ACFF%points% &fочк.) → %reward% &#00ACFF×%units%"
+change: "Сдача: &#00ACFF%shards% &fоск."
+success-actionbar: "&#00ACFF«&f Получено &#00ACFF×%units% &fза &#00ACFF%eggs% &fяиц &#00ACFF»"
+unknown-reward: "Укажите награду: &#00ACFF%rewards%"
+player-not-found: "Игрок не найден."
+players-only: "Команда доступна только игрокам."
+no-permission: "Недостаточно прав."
+reloaded: "Конфигурация перезагружена."
+reload-failed: "Ошибка в конфигурации, оставлены прежние настройки. Подробности в консоли."
+saved: "Изменения сохранены и применены."
+save-failed: "Изменения применены, но не записаны на диск. Подробности в консоли."
+not-spawn-egg: "Это не яйцо призыва."
+input-number: "Введите число в чат или &#00ACFFотмена&f."
+input-command: "Введите команду без «/» (%player%, %amount%) или &#00ACFFотмена&f."
+input-invalid: "Неверное значение."
+input-timeout: "Время ввода истекло."
+loop-warning: "Внимание: награда &#00ACFF%reward% &f— яйцо, стоящее дороже своей цены (бесконечный обмен)."
+top-header: "&#00ACFF⌈ Топ по обмену ⌋"
+top-line: "&#00ACFF%place%. &f%name% — &#00ACFF%eggs% &fяиц, &#00ACFF%points% &fочк."
+help: |-
+  &#00ACFF⌈ Обменник яиц ⌋
+  &#00ACFF/eggs &f— открыть меню
+  &#00ACFF/eggs hand <награда> &f— обменять яйца из руки
+  &#00ACFF/eggs all <награда> &f— обменять все яйца
+  &#00ACFF/eggs top &f— топ игроков
+help-admin: |-
+  &#00ACFF/eggs edit &f— редактор
+  &#00ACFF/eggs open <игрок> &f— открыть меню игроку (NPC)
+  &#00ACFF/eggs reload &f— перезагрузить конфиги

@@ -1,0 +1,21 @@
+name: MirageEggExchange
+version: '${project.version}'
+main: org.github.sawervatoryy.mirageEggExchange.MirageEggExchange
+api-version: '1.21.4'
+load: POSTWORLD
+authors: [sawervatoryy]
+description: Обменник яиц призыва мобов
+softdepend: [Vault, PlayerPoints, PlaceholderAPI]
+libraries:
+  - org.xerial:sqlite-jdbc:3.47.1.0
+
+commands:
+  eggexchange:
+    description: Обменник яиц призыва
+    aliases: [exchanger, eggs]
+    usage: /eggexchange [hand|all|top|open|edit|reload]
+
+permissions:
+  mirageexchanger.admin:
+    description: Редактор, reload и открытие меню другим игрокам
+    default: op
